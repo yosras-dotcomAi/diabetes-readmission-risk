@@ -1,0 +1,5 @@
+model,roc_auc,roc_auc_low,roc_auc_high,pr_auc,pr_auc_low,pr_auc_high,brier,brier_low,brier_high,prevalence_test
+Rule: prior-year inpatient stays,0.5391,0.5281,0.5494,0.108,0.0995,0.118,,,,0.0897
+Logistic regression,0.6377,0.6219,0.6523,0.1457,0.1343,0.1601,0.0802,0.0765,0.084,0.0897
+Gradient boosting,0.6448,0.6287,0.659,0.1582,0.1458,0.1748,0.0796,0.0758,0.0833,0.0897
+"Chosen model (boosting), calibration: none",0.6448,0.6287,0.659,0.1582,0.1458,0.1748,0.0796,0.0758,0.0833,0.0897

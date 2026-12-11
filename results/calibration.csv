@@ -1,0 +1,21 @@
+bin,n,mean_predicted,observed,version
+0,1400,0.0375,0.0357,raw scores
+1,1399,0.0498,0.0515,raw scores
+2,1400,0.0574,0.0529,raw scores
+3,1399,0.0648,0.0729,raw scores
+4,1400,0.0726,0.075,raw scores
+5,1399,0.0812,0.0793,raw scores
+6,1399,0.0924,0.0972,raw scores
+7,1400,0.1086,0.1114,raw scores
+8,1399,0.1334,0.1265,raw scores
+9,1400,0.1966,0.1943,raw scores
+0,1400,0.0375,0.0357,after none calibration
+1,1399,0.0498,0.0515,after none calibration
+2,1400,0.0574,0.0529,after none calibration
+3,1399,0.0648,0.0729,after none calibration
+4,1400,0.0726,0.075,after none calibration
+5,1399,0.0812,0.0793,after none calibration
+6,1399,0.0924,0.0972,after none calibration
+7,1400,0.1086,0.1114,after none calibration
+8,1399,0.1334,0.1265,after none calibration
+9,1400,0.1966,0.1943,after none calibration

@@ -1,0 +1,30 @@
+{
+  "raw_encounters": 101766,
+  "raw_patients": 71518,
+  "cohort_patients": 69973,
+  "readmitted_30d": 6277,
+  "readmit_rate_pct": 8.97,
+  "train": 41983,
+  "validation": 13995,
+  "test": 13995,
+  "test_readmitted": 1255,
+  "seed": 42,
+  "n_features": 24,
+  "chosen_model": "boosting",
+  "logistic_C": 0.03,
+  "validation_average_precision": {
+    "logistic": 0.1592,
+    "boosting": 0.1717
+  },
+  "calibration_method": "none",
+  "calibration_cv_brier_on_validation": {
+    "none": 0.0791,
+    "platt": 0.07912,
+    "isotonic": 0.07921
+  },
+  "calibration_slope_before": 0.961,
+  "calibration_intercept_before": -0.084,
+  "calibration_slope_after": 0.961,
+  "calibration_intercept_after": -0.084,
+  "validation_top10pct_cutoff": 0.151
+}
